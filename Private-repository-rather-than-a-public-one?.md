@@ -1,0 +1,1 @@
+Public repositories can be accessed by everyone on the internet. Private repositories can only be accessed by you, people with whom you explicitly share access, and, for organization repositories, certain organization members. There capstone customer should use private repository
